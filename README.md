@@ -4,6 +4,8 @@ Pi extension that registers the `web_search` and `web_fetch` tools, backed by
 the Brave Search API. Also ships `/web-search-config` for interactive API
 key configuration.
 
+![Brave Search API key prompt](https://raw.githubusercontent.com/juicesharp/rpiv-web-tools/main/docs/config.jpg)
+
 ## Installation
 
     pi install npm:@juicesharp/rpiv-web-tools
