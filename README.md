@@ -6,7 +6,7 @@ key configuration.
 
 ## Installation
 
-    pi install npm:rpiv-web-tools
+    pi install npm:@juicesharp/rpiv-web-tools
 
 Then restart your Pi session.
 

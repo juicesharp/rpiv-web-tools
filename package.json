@@ -1,9 +1,22 @@
 {
-  "name": "rpiv-web-tools",
+  "name": "@juicesharp/rpiv-web-tools",
   "version": "0.1.0",
   "description": "Pi extension: web_search + web_fetch via the Brave Search API",
   "keywords": ["pi-package", "pi-extension", "rpiv", "web-search", "brave"],
   "type": "module",
+  "license": "MIT",
+  "author": "juicesharp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juicesharp/rpiv-web-tools.git"
+  },
+  "homepage": "https://github.com/juicesharp/rpiv-web-tools#readme",
+  "bugs": {
+    "url": "https://github.com/juicesharp/rpiv-web-tools/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
   "pi": {
     "extensions": ["./index.ts"]
   },
