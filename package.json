@@ -1,0 +1,15 @@
+{
+  "name": "rpiv-web-tools",
+  "version": "0.1.0",
+  "description": "Pi extension: web_search + web_fetch via the Brave Search API",
+  "keywords": ["pi-package", "pi-extension", "rpiv", "web-search", "brave"],
+  "type": "module",
+  "pi": {
+    "extensions": ["./index.ts"]
+  },
+  "peerDependencies": {
+    "@mariozechner/pi-coding-agent": "*",
+    "@mariozechner/pi-tui": "*",
+    "@sinclair/typebox": "*"
+  }
+}
