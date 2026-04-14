@@ -33,14 +33,6 @@ First match wins:
 1. `BRAVE_SEARCH_API_KEY` environment variable
 2. `apiKey` field in `~/.config/rpiv-web-tools/config.json`
 
-## Migration from rpiv-pi ≤ 0.3.0
-
-If you configured a Brave API key while rpiv-pi bundled this tool, it lived
-at `~/.config/rpiv-pi/web-tools.json`. The new plugin reads
-`~/.config/rpiv-web-tools/config.json` only — run `/web-search-config` once
-to re-enter your key, or continue using the `BRAVE_SEARCH_API_KEY` env var
-(which takes precedence and keeps working unchanged).
-
 ## License
 
 MIT
