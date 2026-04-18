@@ -1,5 +1,7 @@
 # rpiv-web-tools
 
+> **Moved to [`juicesharp/rpiv-mono`](https://github.com/juicesharp/rpiv-mono).** This package now lives at [`packages/rpiv-web-tools`](https://github.com/juicesharp/rpiv-mono/tree/main/packages/rpiv-web-tools) inside the rpiv-mono monorepo. Still published as `@juicesharp/rpiv-web-tools` on npm (no install change). New issues and PRs belong on `rpiv-mono`; this repo is read-only going forward.
+
 Pi extension that registers the `web_search` and `web_fetch` tools, backed by
 the Brave Search API. Also ships `/web-search-config` for interactive API
 key configuration.
